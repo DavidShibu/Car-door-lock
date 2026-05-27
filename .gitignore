@@ -1,0 +1,18 @@
+# Keil uVision Toolchain outputs
+**/MDK-ARM/*/*.o
+**/MDK-ARM/*/*.crf
+**/MDK-ARM/*/*.d
+**/MDK-ARM/*/*.axf
+**/MDK-ARM/*/*.htm
+**/MDK-ARM/*/*.lnp
+**/MDK-ARM/*/*.dep
+**/MDK-ARM/*/*.build_log.htm
+**/MDK-ARM/*/*.map
+**/MDK-ARM/*/*.lst
+**/MDK-ARM/*.uvgui.*
+**/MDK-ARM/DebugConfig/
+**/MDK-ARM/RTE/
+
+# Operating System temporary files
+.DS_Store
+Thumbs.db
